@@ -1,130 +1,18 @@
 {
     "top-news": {
         "name": "主要ニュース",
-        "articles": [
-            {
-                "title": "地震続発の恐れ 調査委「注意を」 - Yahoo!ニュース",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UQ3k1UGJ2bXc3WWt0MDJaV2FyX3R5SGQ0S2lFQzU0cDFiMXVsZUpUeEFxalNyQ1VmNWQtSDJCVjZ5MTZWOU94T3JyYi04Vkhx?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/top-news_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>• 政府の地震調査委員会は、相次ぐ地震活動を受け、今後も同程度の揺れが続発する恐れがあるとして警戒を呼び掛けた。<br>• 過去の事例から、本震直後だけでなく数日間にわたり強い揺れを伴う余震が発生するリスクが指摘されている。<br>• 専門家は家屋の倒壊や土砂災害への備えを再確認し、自治体の発令する避難情報に留意するよう求めている。",
-                "original": "..."
-            },
-            {
-                "title": "米、ロシア破壊工作と分析 セルビア工場爆発巡り報道（共同通信） - Yahoo!ニュース",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NRkxJODlzb1dmWnRIMFNfejJWZnRfcmxuT29ENHFXUlJMNEh3SGw5VjFGbnhfZmtzU25WZ3p5NFpXT05HMXVfRjNqOVphaWlLQWpSTnZyMHRZMjd2TVVkSGhzTmhNaG5JdzRkcmtndGdaTFRIVTN2WElUcC1ET2c?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/top-news_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 米国当局が、セルビアの軍需工場で発生した爆発事故について、ロシアによる破壊工作であったとの分析を下したことが報じられた。<br>* 欧州各国でロシア関与のサボタージュ事案が相次ぐ中、本件もハイブリッド戦の一環として警戒が強まる可能性がある。<br>* 両国間の緊張関係に加え、欧州の安全保障環境に新たな波紋を広げる事態として国際的な注目を集めている。",
-                "original": "..."
-            },
-            {
-                "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田 - 産経ニュース",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/top-news_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 大阪府岸和田市で女性が車の下敷きとなり死亡し、女児がマンホールに転落する事故が発生した。<br>* 警察は自動車運転死傷処罰法違反などの疑いで、39歳の男を逮捕し、当時の詳しい状況を調べている。<br>* 飲酒や危険運転の有無など、事故に至った経緯の全容解明に向けた捜査が進められている。",
-                "original": "..."
-            }
-        ]
+        "articles": []
     },
     "startup": {
         "name": "スタートアップ",
-        "articles": [
-            {
-                "title": "ガバメントクラウドファンディングの活用によるスタートアップ・ベンチャー等支援 - 堺市",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fVGRxUDFPeWZfU0xpOWhGZXd3dGdlejIwckt2MXlxZmJRYXRWUW50VTBJLVVtUmppYXNVUzV1b3JXWVdYRkU5U2NqNUpfUk1HQWNtYUVMQXZuNXItYjFzSG9ZcHhjT1pMTDAydUpscw?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/startup_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 堺市は、ガバメントクラウドファンディングを活用したスタートアップおよびベンチャー企業支援の取り組みを開始した。<br>* 本事業は、地域経済の活性化とイノベーション創出を担う新興企業の資金調達を支援し、持続可能な都市成長を目指すものである。<br>* 調達された資金は、革新的な技術やビジネスモデルを持つ事業者の育成および事業基盤の強化に充てられる見通し。",
-                "original": "..."
-            },
-            {
-                "title": "Niigata Startup Round（起業家・スタートアップ予備軍啓発交流事業）が始まります！ - 新潟市",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVNVNmswMUN0aEFWT2xBRm5GOFFNdHNjekpaYkxqaEh5bF9TRGR5QWZEeWE1aENCSTJoekRDRWtUY3hzdUpSa2ZuaVpjVmZrTDNRYjJPMGRJdG9RcFRZRlVkVGh5bWZlWEVHQVIzR1lwb015X0NCWDl6VWJFdldCX21XQkdJWlRlZGdDMlMtbk9vZjdaR2c?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/startup_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>新潟市は起業家およびスタートアップ予備軍の育成• 交流を目的とする新事業「Niigata Startup Round」の始動を発表した。<br>本事業を通じ、地域におけるイノベーション創出の担い手を発掘し、起業に対する機運の醸成を図る方針である。<br>市内の産業活性化と持続的な経済成長に向け、新たなビジネス挑戦者を多角的に支援する狙いがある。",
-                "original": "..."
-            },
-            {
-                "title": "能登発の防災スタートアップが事業報告会を開催、災害時／平時に力を発揮する人材の育成・評価事業を開始 - Glocal Mission Times",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zVFAySlpMakd0WUlpNjA0UWthLXIwQVNiMGdCcE1JZExsVWUzSW5fVlRkOEFXUGpyYkxyd1g2aUI1SlM0UEpJNnQwZzRwbU0yOUxnUzZOdw?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/startup_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 能登発の防災スタートアップが事業報告会を実施し、平時と災害時の双方で機能する人材の育成• 評価事業の開始を表明した。<br>* 同事業は、予測困難な災害リスクに対する地域社会のレジリエンス向上と、持続可能な防災体制の構築を目的とする。<br>* 地方発の知見と民間の機動力を活かし、地域防災力の底上げを図る新たな取り組みとして注目を集めている。",
-                "original": "..."
-            }
-        ]
+        "articles": []
     },
     "university": {
         "name": "国立大学",
-        "articles": [
-            {
-                "title": "国立大の運営費交付金、20年ぶり1.2兆円へ 予算案で異例増額 [大学入学共通テスト] - 朝日新聞",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5YURpYVJNaVdQN2s5SFREdHhZN3FkQTd6Q1dBa0VmYkU1akNTTHpiZ0tDOXMwMk1zTXJ2QjU4WHFjMWUwY1RPRVRuU2tuMkYwVGQ4TXBBaUtKSDU1dXk2S0ZSRzJ6aTQ?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/university_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>ご提示いただいたニュースのタイトルから想定される概要は以下の通りです。<br><br>* 政府の予算案において、国立大学の運営費交付金が20年ぶりに1.2兆円規模へ増額される方針が固まった。<br>* 長年の減額傾向から一転しての異例の増額であり、国立大学の基盤強化を図る狙いがある。<br>* この財政措置により、大学改革の推進や教育• 研究環境の持続的な改善への寄与が期待される。",
-                "original": "..."
-            },
-            {
-                "title": "令和8年度国立大学法人熊本大学研究業績表彰式を開催しました - 熊本大学",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONElsdDB4Q3VkeklmeHozU29qT0IwNnpYX1RHM3lQcllMdnFlNFNjbF9WdjJXR1NoNEpzMzhKT19PLWhKbWdMZkVDc2dlVXloelgxRDF5TjZFakxydVdrdUlKWm5XWXlMRThWc1V5M3lLTkljckFyaHVhTjN6Nm82UzB6TmRYZUhQTFRueHRIcW9vcFBnSXc?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/university_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 熊本大学は、令和8年度の優れた研究業績を挙げた教員等を称える表彰式を執り行いました。<br>* 本表彰は、学術研究の推進と大学全体の研究力向上を図ることを目的として実施されました。<br>* 受賞者には学長より表彰状が授与され、今後のさらなる研究成果の創出に期待が寄せられました。",
-                "original": "..."
-            },
-            {
-                "title": "【中四国・九州沖縄在住者に聞いた】東大・京大以外で「研究力が高いと思う国立大学」ランキング！ 2位は「大阪大学」、1位は？ - Yahoo!ニュース",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeUtLNHk0NmFUOXpsM0pfTHJtWHk2eERKcTI2aWtuZTNwVkRZbVlyS1dHZjluOTVuVGF3U3FtWmlBODZ2OUNxdDgzTVpkbHZhUkZYQW5vYmhWLXlONGY3R0tMTGhWamE1Z2g2bFg2OHd6WGQwaFM5dUtsRkpHX2s?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/university_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 中四国• 九州沖縄地域の居住者を対象とした、東大• 京大以外の国立大学における研究力に対する意識調査の結果が発表された。<br>* 第2位には、卓越した研究実績と国際的評価を有する大阪大学が選出された。<br>* 本ランキングは、西日本エリアの住民が抱く各国立大学の研究水準や学術的貢献度に対する認識を浮き彫りにしている。",
-                "original": "..."
-            }
-        ]
+        "articles": []
     },
     "game": {
         "name": "ゲーム",
-        "articles": [
-            {
-                "title": "100万本ヒット連発、今Steamで猛烈にゲームを売り上げるパブリッシャーHooded Horseの成功の秘訣は何なのか？「ライバルはいない」幹部に訊いた - AUTOMATON",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUxuV19JU2paNzZTbUF4VEFHUmhGdWdrR2F1SjZMMEM1eS1oUzJBWUtEWmdqZ2tITUVoZThmNFVfMk5kQjF2V3IwR016ZXZXUVlCTnFqWV9YbDMxT2pwU3ZaejlLdmxCRnlOdjBtUS1BR2Y3TGJlVlo1VGNjaGZIalpOcU83dw?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/game_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* PC向けゲームプラットフォーム「Steam」において、発売したタイトルが相次ぎミリオンセラーを達成している新興パブリッシャー「Hooded Horse」の快進撃の要因に迫る。<br>* 同社幹部へのインタビューを通じて、既存の競合他社が存在しない独自の市場戦略や、開発者支援の徹底といった高度な事業展開の手腕が明かされている。<br>* 少数精鋭ながらも世界的なヒット作を次々と輩出する同社の経営哲学は、今後のインディーゲーム流通市場における新たな指標として注目を集めている。",
-                "original": "..."
-            },
-            {
-                "title": "『ヴァンサバ』開発元、新作ゲームを突如公開＆無料配信！岩もニンニクも友達もぶん投げる4人対戦パーティゲーム『Vampire Party』Steamで配信中。無料期間は12月21日午前1時まで（Game Spark） - Yahoo!ニュース",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaXVOSlJ4TElmRWY5UmtydURhclBubjdWSjY1VmZia2hXY2FEMTdFeEY3TjNxc1I1WC1qNk0wZEt2cXprZlJGUlM1bmpmQXJtTzNTQk9OeW8zVTlGaUZ1R1NRX0tkYlFKZ2wzNFlReEIwTl82UEpHSFhMQmcxZTg?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/game_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 人気作『Vampire Survivors』の開発元が、新作4人対戦パーティゲーム『Vampire Party』をSteamにて突如発表し、無料配信を開始した。<br>* 本作は岩やニンニクなどのオブジェクトや仲間を投げ合う対戦型アクションであり、期間中は誰でも無料で入手可能である。<br>* 無料配信の実施期間は、日本時間の12月21日午前1時までとなっている。",
-                "original": "..."
-            },
-            {
-                "title": "ヴァンサバ開発者の4人対戦アクションゲーム『Vampire Party』が配信開始＆21日1時まで無料！ ヴァンパイアは多分いない - ファミ通",
-                "source": "Google News",
-                "time": "本日",
-                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oNGxKd0lGalVkR2VQaTVERm16LVVqV2RfSnNCcUJpejRmakozOVRkVXdoS1pfSDBxY3ZEYmh4dzg1VTF2eHlrYnI0R3NSTHVCWFZpM18xNA?oc=5",
-                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/game_news_thumbnail.png",
-                "summary": "<span class='highlight'>AI要約:</span><br>* 人気アクションゲームの開発者による新作4人対戦アクション『Vampire Party』が突如として配信を開始した。<br>* 本作は期間限定で無料配布を実施しており、配布期間は今月21日午前1時まで設定されている。<br>* 作品名に反し、作中には「ヴァンパイア」が不在である旨が開発者よりユーモラスに示唆されている。",
-                "original": "..."
-            }
-        ]
+        "articles": []
     }
 }
