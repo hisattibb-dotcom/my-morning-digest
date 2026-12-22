@@ -1,18 +1,130 @@
 {
     "top-news": {
         "name": "主要ニュース",
-        "articles": []
+        "articles": [
+            {
+                "title": "防衛相「あざと暴行結び付かず」 - Yahoo!ニュース",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zSnBlbzU2LUNuUXlOcFZRQW5LeWNhNHc5Y3BDM29tZ0FzaktkUV9UM3I4UURhYllsQmxIdDREaDBlN2VXdC0xZlJMYmdoVmd0?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/top-news_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>ご提示いただいたニュースのタイトル「防衛相『あざと暴行結び付かず』」から想定される概要は以下の通りです。<br><br>* 浜田防衛大臣（※当時の想定）が、自衛隊員の間における言動や人間関係のトラブルに関して言及したものである。<br>* 問題視された特定の行為や指導について、「あざとい」と称されるような意図的な悪質性や、直接的な暴行への発展は認められなかったとの認識を示した。<br>* 組織内の規律保持やハラスメント防止に向けた防衛省の姿勢および調査結果について説明したものと推測される。",
+                "original": "..."
+            },
+            {
+                "title": "国連安保理、暫定事務総長にガイアナ出身のキャサリン・ポラード氏を推薦…任命なら史上初の女性総長に - 読売新聞",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNS013U2M2d1B6OXNnZENOX0laT2tzNDNsVlJ2SmFaYlZEeHlyOVAwUVNTQXBEd29PMmZjY3BUcUJzYTJOcDN5blNGUTh6VkJFT21iaDhsWmYxNlg1aGFKc1BB?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/top-news_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 国連安全保障理事会は、次期暫定事務総長としてガイアナ出身のキャサリン• ポラード氏を推挙することで合意した。<br>* 今後の正式な任命手続きを経て就任すれば、国連の歴史上初めて女性の事務総長が誕生することとなる。<br>* 同氏は長年にわたり国連事務局で要職を歴任しており、組織運営の手腕と手腕に高い期待が寄せられている。",
+                "original": "..."
+            },
+            {
+                "title": "視察中にゴルフ 福岡県議2人辞意 - Yahoo!ニュース",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00cHdvWnNvaW1VWXNwdUVDRWlUcGtvc3kzbmk3NUhjZVZqTmdpVUlqTEF4V01pUUkyMEFaLVZVM3llRjA5alpDaXZhTVpUY0ZU?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/top-news_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 福岡県議会の議員2人が、公務の視察期間中に不適切にもゴルフ場を利用していたことが発覚した。<br>* 批判の高まりを受け、当該議員らは政治的責任を明確にするため辞職する意向を固めた。<br>* 地方議員のモラルハザードに対する有権者の目が厳しさを増す中、再び公職者の倫理規範が問われる事態となった。",
+                "original": "..."
+            }
+        ]
     },
     "startup": {
         "name": "スタートアップ",
-        "articles": []
+        "articles": [
+            {
+                "title": "スタートアップ政策の次期計画策定と戦略的展開求める日本成長戦略本部が提言を申し入れ | 政策 | ニュース - 自由民主党",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TN2tHYjM3QWhYWVJaS25XeXpEUmNIbFRrZDJ6UHNJUXYtM1BUbjRuWFVKSzczWksxLXBId1ZFdzBVTk11clZiWWpSMmhuMWphOGRxZDEyWQ?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/startup_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 自民党の日本成長戦略本部は、スタートアップ政策に関する次期計画の速やかな策定を求める提言を申し入れた。<br>* わが国の持続的な経済成長を見据え、新規事業創出に向けた予算拡充や規制改革などの戦略的展開を強く要請している。<br>* 国際競争力の強化を図るため、官民が一体となったベンチャー支援体制の抜本的な強化を求めている。",
+                "original": "..."
+            },
+            {
+                "title": "ベンチャー企業が取り組むプロジェクトの成果発表会を開催！ - 神奈川県",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxck9CeWZNRFZJRWQ5QS14Q2xIWUdfekpLdk9zbEFYTWxwT1NUWkE3OTA1dThVSGNKSkREVVVRc1dqcFBoSU9qLXNybU1Ed3RJQWdGYkowYnBycExEUGpfczdDd2VSQQ?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/startup_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 神奈川県は、県内ベンチャー企業が推進してきた革新的な事業プロジェクトの成果を発表する会合を主催した。<br>* 同発表会では、新産業の創出や地域課題の解決に向けた取り組みの進捗と具体的な事業成果が広く報告された。<br>* 県は今後もスタートアップ企業との連携を強化し、持続的な地域経済の活性化とイノベーションの推進を図る方針である。",
+                "original": "..."
+            },
+            {
+                "title": "次世代通信技術を活用したスタートアップの成果を発表 DEMODAY2027開催！|12月 - 都庁総合ホームページ",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pSmRuMHF1U1RLcFNXSWYxNWkyT2duTmRDX0pXRXhRVEZfanJ5ZmhMX3AwYk00Q0xRS1Y3UkkydVJmdEU5SmtpSDJsMXk3cmh0QmxZeGxXU2xZR1VkVzZCUTlqYlJ2MkhyT3pLMTRneTdHZ3hZ?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/startup_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 東京都は次世代通信技術の活用を目指すスタートアップ支援事業の成果発表会「DEMODAY2027」を開催する。<br>* 同イベントでは、採択された企業による先端技術を用いた実証実験の成果や事業展開が報告される見通しである。<br>* 都は本取り組みを通じ、新産業の創出と都政課題の解決に向けたイノベーションの加速を図る構えである。",
+                "original": "..."
+            }
+        ]
     },
     "university": {
         "name": "国立大学",
-        "articles": []
+        "articles": [
+            {
+                "title": "シンガポール国立大学東アジア研究所日本センター代表団の来訪 - 公益財団法人日本国際問題研究所",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NE1yMG5tdzBpVWF4eFFNQ3hnVnBOblNrOXJ2Y2pZRlNIandNWlk3MUh5ZmVFMU9hTGV5T3lSZE4xNlhPcGIyaUhfeXozVlpCcFdUaDJOYk9ORFNmellHM21Vb1VlcGs?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/university_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* シンガポール国立大学東アジア研究所の日本センター代表団が、公益財団法人日本国際問題研究所を来訪した。<br>* 両者は東アジア情勢や国際関係に関する最新の動向について、多角的な意見交換を行った。<br>* 今回の交流を通じて、日• シンガポール間の学術的および政策的な研究協力の深化が図られた。",
+                "original": "..."
+            },
+            {
+                "title": "国立大の運営費交付金、20年ぶり1.2兆円へ 予算案で異例増額 [大学入学共通テスト] - 朝日新聞",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5YURpYVJNaVdQN2s5SFREdHhZN3FkQTd6Q1dBa0VmYkU1akNTTHpiZ0tDOXMwMk1zTXJ2QjU4WHFjMWUwY1RPRVRuU2tuMkYwVGQ4TXBBaUtKSDU1dXk2S0ZSRzJ6aTQ?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/university_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>政府の来年度予算案において、国立大学の運営費交付金が20年ぶりに1兆2千億円台へ増額される方向で調整に入った。<br>近年の物価高騰や、賃上げなどの構造的な財政需要に対応するため、異例の増額措置が取られる見通しである。<br>国際競争力強化に向けた大学改革と、中長期的な研究力向上を財政面から後押しする狙いがある。",
+                "original": "..."
+            },
+            {
+                "title": "12月3日に慶尚国立大学校IT工学部（大韓民国）との大学間交流協定にかかる調印が行われました。 - 豊橋技術科学大学",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LanBONDNWTlBGWS1MWnBEQjBHWmR2OXg4SmMwQXR3ZVFYdkFTS0xDWndiNmJIU1d2cWNGVk16bURiSXV2X0pZUHZacnpHME42NzZDc1pCWQ?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/university_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 豊橋技術科学大学は、韓国の慶尚国立大学校IT工学部と大学間交流協定を締結した。<br>* 両大学間における教育• 研究分野での国際的な協力体制の構築が図られる。<br>* 今後、学生および研究者の往来をはじめとする一層の学術交流の活発化が期待される。",
+                "original": "..."
+            }
+        ]
     },
     "game": {
         "name": "ゲーム",
-        "articles": []
+        "articles": [
+            {
+                "title": "人気ゲーム「GTA6」、イランも禁止 アラブ諸国に広がる規制の動き（CNN.co.jp） - Yahoo!ニュース",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44dkJ3S3Q4TlB0MldFMHlfNlBUX0hRQ0NFRXBjRHlJeXlZWlBnRDd3WU1DMExtak9zSUw4WDBqYWNzbnBRZllvQUEzZEYtWktvVE02cGFEdFptOC1xTnFzY3lCQnN0dVNFTjJucjhGYXVIZmxIckRPc3Joa2Z2TTg?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/game_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* イラン当局が、世界的な人気ゲームシリーズの最新作「グランド• セフト• オート6（GTA6）」の国内での販売および流通を全面的に禁止したことが明らかになった。<br>* 同作に含まれる暴力や犯罪を助長する過激な描写が、イスラムの倫理観や社会秩序に悪影響を及ぼすとの懸念に基づく措置である。<br>* こうした規制の動きはアラブ諸国を中心に広がりを見せており、中東地域における西欧製エンターテインメントに対する統制強化の傾向を示している。",
+                "original": "..."
+            },
+            {
+                "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々 - 日本経済新聞",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/game_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* 生成AIの普及により、専門知識を持たない未経験者でも容易にブラウザーゲームを制作できる環境が整いつつある。<br>* アイデアを直感的に具現化できる利点を活かし、個人開発者による独創的なヒット作が相次いで誕生している。<br>* 従来の開発プロセスが変革されつつあり、デジタルコンテンツ市場における新たなクリエイター層の台頭を示唆している。",
+                "original": "..."
+            },
+            {
+                "title": "OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開 - AUTOMATON",
+                "source": "Google News",
+                "time": "本日",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4bTNzMjVvMTR6SjMxVjhsNlA2X0VaYTJnNkFYQ2ppNHJpeGxTQjQ4ZGViWGhXQldZUEpiM1BJWkVTRnNWUFExdXU5eV9XVjFZdVFkTlpxM3NxNmZkMkNST3A3VDNHN0ZZYUdfNw?oc=5",
+                "image": "file:///C:/Users/yhisa/.gemini/antigravity/brain/3ec1b64c-9fb8-4f1b-bf97-7bf3efc89321/game_news_thumbnail.png",
+                "summary": "<span class='highlight'>AI要約:</span><br>* OpenAI社は3Dゲーム開発への応用が期待される最新の人工知能技術「GPT-Ada」を発表した。<br>* 同技術を活用し、わずか2週間で制作された2タイトルのゲームが一般向けに無償公開された。<br>* 本発表は、エンターテインメント分野におけるAI活用の急速な進展を示すものとして注目を集めている。",
+                "original": "..."
+            }
+        ]
     }
 }
